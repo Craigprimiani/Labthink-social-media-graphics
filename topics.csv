@@ -51,3 +51,7 @@ lc,wvtr_c370h,C370H WVTR,,2026-12-21
 lc,headspace,Headspace analysis,,2026-12-21
 lc,talk_to_expert,Talk to an expert,,2026-12-21
 lc,global_support,Global support,,2026-12-21
+em,mason_jar,"Mason jar patent 1858 (age 26), rubber ring 1868",https://www.smithsonianmag.com/innovation/brief-history-mason-jar-180975546/,2026-12-24
+em,o_ring,"O-ring, Christensen filed 1937 at 72, $75,000 lump sum",https://engines.egr.uh.edu/episode/555,2026-12-24
+lc,leak_vs_seal,Leak test vs seal strength explainer,general explainer (ASTM D3078 verified at astm.org but not used on graphic),2026-12-24
+lc,thickness_first,Measure thickness before barrier testing,https://www.ift.org/food-technology-magazine/predicting-permeability-transmission-rate-for-multilayer-materials,2026-12-24
