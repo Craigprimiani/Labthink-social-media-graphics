@@ -55,3 +55,7 @@ em,mason_jar,"Mason jar patent 1858 (age 26), rubber ring 1868",https://www.smit
 em,o_ring,"O-ring, Christensen filed 1937 at 72, $75,000 lump sum",https://engines.egr.uh.edu/episode/555,2026-12-24
 lc,leak_vs_seal,Leak test vs seal strength explainer,general explainer (ASTM D3078 verified at astm.org but not used on graphic),2026-12-24
 lc,thickness_first,Measure thickness before barrier testing,https://www.ift.org/food-technology-magazine/predicting-permeability-transmission-rate-for-multilayer-materials,2026-12-24
+em,teflon_cylinder,"Teflon/PTFE: Plunkett 1938 TFE cylinder gave no gas, white powder; first use Manhattan Project",https://www.sciencehistory.org/education/scientific-biographies/roy-j-plunkett/,2026-12-27
+em,polyethylene_1933,"Polyethylene: Gibson & Fawcett, ICI, 27 Mar 1933, 1900 atm 170C waxy solid; full-scale production 1939; moisture resistance",https://www.thechemicalengineer.com/features/cewctw-dermot-manning-and-colleagues-at-ici-plastic-fantastic/,2026-12-27
+lc,condition_samples,Testing tip: condition samples (temperature/humidity) before testing,general explainer (no standard cited),2026-12-27
+lc,test_several,Testing tip: test several specimens and read the spread,general explainer (no standard cited),2026-12-27
