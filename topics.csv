@@ -59,3 +59,6 @@ em,teflon_cylinder,"Teflon/PTFE: Plunkett 1938 TFE cylinder gave no gas, white p
 em,polyethylene_1933,"Polyethylene: Gibson & Fawcett, ICI, 27 Mar 1933, 1900 atm 170C waxy solid; full-scale production 1939; moisture resistance",https://www.thechemicalengineer.com/features/cewctw-dermot-manning-and-colleagues-at-ici-plastic-fantastic/,2026-12-27
 lc,condition_samples,Testing tip: condition samples (temperature/humidity) before testing,general explainer (no standard cited),2026-12-27
 lc,test_several,Testing tip: test several specimens and read the spread,general explainer (no standard cited),2026-12-27
+lc,c406h_mount_once,"C406H: OTR and WVTR from one sample mounting, three test modes",https://www.labthinkinternational.com/productdocumenten/C406H.pdf,2026-12-29
+lc,c406h_footprint,"C406H: 1/3 the width of a traditional six-cell instrument; 49 cm W x 60 cm H x 66 cm D",https://www.labthinkinternational.com/productdocumenten/C406H.pdf,2026-12-29
+lc,c406h_one_key,"C406H: automatic mode, one-key start, automatic clamping, 12-inch touch panel",https://www.labthinkinternational.com/productdocumenten/C406H.pdf,2026-12-29
