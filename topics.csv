@@ -59,3 +59,5 @@ em,teflon_cylinder,"Teflon/PTFE: Plunkett 1938 TFE cylinder gave no gas, white p
 em,polyethylene_1933,"Polyethylene: Gibson & Fawcett, ICI, 27 Mar 1933, 1900 atm 170C waxy solid; full-scale production 1939; moisture resistance",https://www.thechemicalengineer.com/features/cewctw-dermot-manning-and-colleagues-at-ici-plastic-fantastic/,2026-12-27
 lc,condition_samples,Testing tip: condition samples (temperature/humidity) before testing,general explainer (no standard cited),2026-12-27
 lc,test_several,Testing tip: test several specimens and read the spread,general explainer (no standard cited),2026-12-27
+em,echo_satellite,"Echo 1: passive comms satellite, launched 12 Aug 1960, 100 ft aluminized Mylar balloon reflecting signals between ground stations",https://www.nasa.gov/image-article/beginning-2; https://www.si.edu/object/satellite-skin-echo-1%3Anasm_A19610022000,2026-12-30
+lc,otr_or_wvtr,"Which test do I need: OTR or WVTR explainer",general explainer (no standard cited),2026-12-30
